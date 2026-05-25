@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# hotdrc local connection config
+.hotdrc
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
